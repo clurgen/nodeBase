@@ -8,7 +8,7 @@ const path = require("path");
 
 mongoose
   .connect(
-    "mongodb+srv://clement:motdepasse@cluster0.jtqstzc.mongodb.net/?retryWrites=true&w=majority",
+    process.env.MONGODB_URI,
     { useNewUrlParser: true, useUnifiedTopology: true }
   )
   .then(() => console.log("Connexion à MongoDB réussie !"))
